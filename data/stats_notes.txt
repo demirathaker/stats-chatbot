@@ -1,0 +1,55 @@
+Probability rules: P(A∪B)=P(A)+P(B)−P(A∩B); P(A|B)=P(A∩B)/P(B); Bayes: P(A|B)=P(B|A)P(A)/P(B).
+
+Expected value: E[aX+b]=aE[X]+b. Variance: Var(X)=E[X²]−(E[X])². Var(aX+b)=a²Var(X). Covariance: Cov(X,Y)=E[XY]−E[X]E[Y].
+
+Indicator trick: For event A, I_A ∈ {0,1}. E[I_A]=P(A). Often simplifies proofs and expectations.
+
+Discrete distributions: Bernoulli(p), Binomial(n,p), Geometric(p), Poisson(λ). Continuous: Uniform(a,b), Exponential(λ), Normal(μ,σ²), Gamma(k,θ), Beta(α,β).
+
+Binomial pmf: P(X=k)=C(n,k)p^k(1−p)^{n−k}. Mean np, variance np(1−p). Poisson pmf: P(X=k)=e^{−λ}λ^k/k!, mean=variance=λ.
+
+Normal standardization: If X~N(μ,σ²) then Z=(X−μ)/σ ~ N(0,1). Sums of independents are normal with means/variances added.
+
+CLT: For i.i.d. with mean μ and variance σ², √n( \bar{X} − μ )/σ → N(0,1). Use σ≈s when unknown.
+
+Confidence intervals (mean, σ known): \bar{X} ± z_{1−α/2} σ/√n. Unknown σ: \bar{X} ± t_{df,1−α/2} s/√n.
+
+Proportion CI: \hat{p} ± z_{1−α/2} √( \hat{p}(1−\hat{p})/n ). For small n use Wilson or exact methods.
+
+Hypothesis tests: Choose H0/H1, test statistic, null distribution, p-value, decision vs α, report effect size and CI.
+
+Two-sample means (independent): equal variances → pooled t; unequal variances → Welch’s t. Paired data → t-test on differences.
+
+Chi-square tests: Goodness-of-fit for multinomial; independence for contingency tables. Test statistic ∑(O−E)²/E with df based on categories.
+
+ANOVA: Compares k group means using F = MS_between / MS_within. Assumes normality, equal variances, independence.
+
+Linear regression: y = β0 + β1 x + ε. OLS β̂ = (XᵀX)^{-1} Xᵀ y. R² = 1 − SSE/SST. Check residuals for homoscedasticity and normality.
+
+Logistic regression: P(Y=1|x)=1/(1+e^{−xᵀβ}). Fit via MLE. Interpret coefficients on the log-odds scale; exp(β) gives odds ratios.
+
+Regularization: Ridge adds λ||β||², Lasso adds λ||β||₁. Reduces variance and helps with multicollinearity/feature selection.
+
+MLE workflow: write likelihood L(θ|x), take log ℓ(θ), differentiate ∂ℓ/∂θ, set to zero, solve; confirm max via second derivative or profile likelihood.
+
+Sampling strategies: SRS, stratified, cluster, systematic. Stratified reduces variance when strata differ.
+
+Bootstrap: Resample with replacement to estimate sampling distributions, SEs, and CIs without strong parametric assumptions.
+
+Multiple testing: p-values inflate false positives. Control FWER (Bonferroni) or FDR (Benjamini–Hochberg).
+
+Effect size: Cohen’s d, odds ratios, correlation r. Report alongside p-values to reflect practical significance.
+
+Common pitfalls: p-hacking, fishing expeditions, ignoring assumptions, conflating correlation with causation, survivorship bias.
+
+Power basics: Larger n, larger effect, smaller variance, or larger α → higher power. Plan n before running the study.
+
+Markov/Chebyshev: Bounds on tail probabilities using moments. Useful when distributions are unknown.
+
+Delta method: Approximates Var(g(θ̂)) ≈ (g′(θ))² Var(θ̂). Handy for functions of estimators.
+
+Bayesian basics: Prior p(θ), likelihood p(x|θ), posterior p(θ|x) ∝ p(x|θ)p(θ). Conjugacy yields closed-form posteriors (e.g., Beta–Binomial, Normal–Normal).
+
+Design of experiments: Randomization, replication, blocking. Factorial designs measure interactions between factors.
+
+Time series quick hits: ACF/PACF for ARMA identification, stationarity checks, differencing to remove trends.

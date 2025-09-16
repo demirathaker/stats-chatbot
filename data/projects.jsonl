@@ -1,0 +1,20 @@
+{"text": "Q: What is the difference between Type I and Type II errors? A: Type I is rejecting a true null (α), Type II is failing to reject a false null (β); power = 1 − β."}
+{"text": "Q: When should I use a paired t-test? A: When observations come in natural pairs (before/after, matched subjects) and you test the mean of differences."}
+{"text": "Q: What are assumptions of linear regression? A: Linearity, independence, homoscedasticity, and normally distributed residuals (for inference)."}
+{"text": "Q: How do I interpret a 95% CI? A: The procedure captures the true parameter in 95% of repeated samples; it’s not a 95% probability about a fixed parameter."}
+{"text": "Q: When to use Welch’s t-test? A: For two independent means when variances are unequal or sample sizes differ."}
+{"text": "Q: What is the Central Limit Theorem? A: For large n, the sampling distribution of the mean is approximately normal with mean μ and variance σ²/n."}
+{"text": "Q: Difference between z-test and t-test? A: z-test uses known σ or very large n; t-test uses sample s and t distribution for small/moderate n."}
+{"text": "Q: What is a p-value? A: Probability of observing data as extreme or more under H0; not the probability H0 is true."}
+{"text": "Q: What is logistic regression used for? A: Binary outcomes; coefficients are in log-odds, exp(β) gives odds ratios."}
+{"text": "Q: What is overfitting? A: Fitting noise instead of signal; high train accuracy but poor generalization; mitigate via regularization or simpler models."}
+{"text": "Q: What is the chi-square test of independence? A: Tests association between categorical variables in a contingency table via ∑(O−E)²/E."}
+{"text": "Q: What is Bonferroni correction? A: Tests each of m hypotheses at α/m to control family-wise error rate."}
+{"text": "Q: What is the bootstrap? A: Resampling with replacement to approximate sampling distributions and compute SEs/CIs without strong parametric assumptions."}
+{"text": "Q: How to pick sample size? A: Choose α, desired power, effect size, and variability; solve power equation or use software."}
+{"text": "Q: What is the LLN? A: The sample mean converges in probability to the true mean as n increases."}
+{"text": "Q: What is an odds ratio? A: exp(β) in logistic regression; >1 increases odds, <1 decreases odds per unit change in predictor."}
+{"text": "Q: When to use a nonparametric test? A: When parametric assumptions (normality, equal variances) are dubious or data are ordinal; use Wilcoxon/Mann–Whitney."}
+{"text": "Q: What is multicollinearity? A: Strong correlation among predictors; inflates SEs; diagnose with VIF and mitigate via ridge or feature selection."}
+{"text": "Q: Difference between confidence interval and prediction interval? A: CI for mean response; PI for a new observation (wider)."}
+{"text": "Q: What is ANOVA? A: Tests equality of k group means using variance ratios (F statistic) under normality and equal variance assumptions."}
